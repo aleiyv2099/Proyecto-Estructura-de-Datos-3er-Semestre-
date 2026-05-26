@@ -1,0 +1,35 @@
+# Archivos compilados
+build/
+dist/
+
+# Archivos de caché de NetBeans
+nbproject/private/
+nbproject/build-impl.xml
+
+# Caché y temporales del IDE
+.nb-gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# Archivos de configuración local del IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos de credenciales o configuración sensible
+src/db.properties
+*.properties.local
+credentials.properties

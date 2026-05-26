@@ -1,0 +1,4 @@
+db.url=jdbc:mysql://hostname:3306/nombre_base_de_datos
+db.user=tu_usuario
+db.password=tu_contrasenia
+db.driver=com.mysql.cj.jdbc.Driver
